@@ -2,8 +2,9 @@
   <modelVersion>4.0.0</modelVersion>
   <parent>
     <groupId>com.boc2</groupId>
-    <artifactId>eform</artifactId>
+      <artifactId>eform-parent</artifactId>
     <version>0.0.1-SNAPSHOT</version>
+    <relativePath>../parent-pom/pom.xml</relativePath>  
   </parent>
   <artifactId>docker-app</artifactId>
   
@@ -16,17 +17,13 @@
         
         <!-- 引用公共模块 -->
         <dependency>
-            <groupId>com.yourcompany</groupId>
+            <groupId>com.boc2</groupId>
             <artifactId>common-lib</artifactId>
             <version>1.0.0-SNAPSHOT</version>
+            
         </dependency>
 
-        <!-- 其他依赖 -->
-        <dependency>
-            <groupId>org.projectlombok</groupId>
-            <artifactId>lombok</artifactId>
-            <scope>provided</scope>
-        </dependency>
+
     </dependencies>
 
     <build>

@@ -1,4 +1,4 @@
-package com.boc2;
+package com.boc;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -6,9 +6,9 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 import comon.dto.ApiResponse;
 
 @SpringBootApplication
-public class BatchApplication {
+public class DockerApplication {
     public static void main(String[] args) {
     	ApiResponse aa;
-        SpringApplication.run(BatchApplication.class, args);
+        SpringApplication.run(DockerApplication.class, args);
     }
 }
