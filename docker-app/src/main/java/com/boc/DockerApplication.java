@@ -6,9 +6,11 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 import comon.dto.ApiResponse;
 
 @SpringBootApplication
+@EnableAsync
+@EnableScheduling
 public class DockerApplication {
     public static void main(String[] args) {
-    	ApiResponse aa;
+ 
         SpringApplication.run(DockerApplication.class, args);
     }
 }
